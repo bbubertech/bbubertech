@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Barbaros Büber. Backend and full-stack developer in İzmir. PHP, Python and TypeScript, since 2017." src="assets/header-light.svg" width="100%">
+  <img alt="Barbaros Büber. Backend and full-stack developer. PHP, Python and TypeScript, since 2017." src="assets/header-light.svg" width="100%">
 </picture>
 
 I build the parts of a product that have to keep working when nobody is looking:

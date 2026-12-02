@@ -111,7 +111,7 @@ def banner(theme: str) -> str:
     w, h = 1200, 340
     left = 64
     name, _ = text_path("Barbaros Büber", left, 128, 64, 600, tracking=-0.015)
-    line1, _ = text_path("Backend and full-stack developer in İzmir.", left, 182, 24, 400)
+    line1, _ = text_path("Backend and full-stack developer.", left, 182, 24, 400)
     line2, _ = text_path("PHP, Python and TypeScript, since 2017.", left, 216, 24, 400)
 
     # The career as a ruler: one major tick per year, the amber mark at today.
@@ -135,7 +135,7 @@ def banner(theme: str) -> str:
     now_x = x0 + (2026 + 11 / 12 - 2017) * step
     status, status_w = text_path("Open to remote work", 0, 0, 16, 450)
     status_x = x1 - status_w
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Barbaros Büber. Backend and full-stack developer in İzmir. PHP, Python and TypeScript, since 2017.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Barbaros Büber. Backend and full-stack developer. PHP, Python and TypeScript, since 2017.">
   <rect width="{w}" height="{h}" fill="{bg}" />
   <path d="{name}" fill="{ink}" />
   <path d="{line1}" fill="{muted}" />
