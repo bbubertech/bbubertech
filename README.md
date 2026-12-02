@@ -10,12 +10,21 @@ Python on the backend and a Vue or React panel on top.
 
 ### Selected work
 
-| | |
-|---|---|
-| [**laravel-saas-api**](https://github.com/bbubertech/laravel-saas-api) | Multi-tenant REST API: tenant isolation, roles, plan limits, audit log, queued CSV imports, signed webhooks. Laravel 13, MySQL, Redis. |
-| [**py-automation-kit**](https://github.com/bbubertech/py-automation-kit) | Redis job queue with retries, a polite async HTTP client, Playwright flows and Excel/PDF reports. Python 3.12, asyncio. |
-| [**vue-admin-panel**](https://github.com/bbubertech/vue-admin-panel) | Admin panel for the API above, with URL-synced tables, side-panel forms and live import progress. Vue 3, TypeScript. |
-| [**webhook-relay**](https://github.com/bbubertech/webhook-relay) | Receives signed webhooks, verifies them and fans them out with retries. Node.js, TypeScript, Fastify. |
+**[laravel-saas-api](https://github.com/bbubertech/laravel-saas-api)**<br>
+Multi-tenant REST API: tenant isolation, roles, plan limits, audit log, queued CSV imports
+and signed webhooks. Laravel 13, MySQL, Redis.
+
+**[py-automation-kit](https://github.com/bbubertech/py-automation-kit)**<br>
+Redis job queue with retries, a polite async HTTP client, Playwright flows and Excel/PDF
+reports. Python 3.12, asyncio.
+
+**[vue-admin-panel](https://github.com/bbubertech/vue-admin-panel)**<br>
+Admin panel for the API above, with URL-synced tables, side-panel forms and live import
+progress. Vue 3, TypeScript.
+
+**[webhook-relay](https://github.com/bbubertech/webhook-relay)**<br>
+Receives signed webhooks, verifies them and fans them out to other services with retries.
+Node.js, TypeScript, Fastify.
 
 ### Day to day
 
