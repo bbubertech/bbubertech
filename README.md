@@ -26,6 +26,10 @@ progress. Vue 3, TypeScript. [Live demo](https://bbubertech.github.io/vue-admin-
 Receives signed webhooks, verifies them and fans them out to other services with retries.
 Node.js, TypeScript, Fastify.
 
+**[relay-console](https://github.com/bbubertech/relay-console)**<br>
+The operations console for webhook-relay: a live route map, event search and bulk retries.
+React 19, TypeScript, TanStack. [Live demo](https://bbubertech.github.io/relay-console/?demo).
+
 ### Day to day
 
 **Backend** &nbsp; PHP, Laravel, Python, Node.js, REST, queues and workers<br>
