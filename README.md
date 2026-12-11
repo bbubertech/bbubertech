@@ -20,7 +20,7 @@ reports. Python 3.12, asyncio.
 
 **[vue-admin-panel](https://github.com/bbubertech/vue-admin-panel)**<br>
 Admin panel for the API above, with URL-synced tables, side-panel forms and live import
-progress. Vue 3, TypeScript.
+progress. Vue 3, TypeScript. [Live demo](https://bbubertech.github.io/vue-admin-panel/).
 
 **[webhook-relay](https://github.com/bbubertech/webhook-relay)**<br>
 Receives signed webhooks, verifies them and fans them out to other services with retries.
